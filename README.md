@@ -2,7 +2,7 @@
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 284/550 ⭐
+  Advent of Code - 284/554 ⭐
 </h1>
 <h1 align="center">
   2024 - 50 ⭐ - 

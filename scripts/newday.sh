@@ -29,6 +29,7 @@ fi
 mkdir -p "$DIR_NAME"
 
 cat >"$FNAME" <<EOF
+import sys
 import time
 
 from aocfw import AdventOfCodeClient
@@ -48,7 +49,10 @@ def part2(part_data):
 if __name__ == "__main__":
     client = AdventOfCodeClient()
 
-    data = client.get_input(YEAR, DAY)
+    try:
+        data = client.get_input(YEAR, DAY)
+    except RuntimeError as error:
+        sys.exit(f"❌ {YEAR} Tag {DAY}: {error}")
     answer = part1(data)
     print("Part 1:", answer)
     res = client.submit_answer(YEAR, DAY, 1, answer)
