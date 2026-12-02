@@ -2,8 +2,14 @@
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 284/554 ⭐
+  Advent of Code - 286/554 ⭐
 </h1>
+<h1 align="center">
+  2026 - 2 ⭐ - Python
+</h1>
+<a href="2026-py/day01/2026_day01.py">
+  <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
+</a>
 <h1 align="center">
   2024 - 50 ⭐ - 
 </h1>
