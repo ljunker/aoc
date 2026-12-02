@@ -2,13 +2,52 @@
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 286/554 ⭐
+  Advent of Code - 290/554 ⭐
 </h1>
 <h1 align="center">
   2026 - 2 ⭐ - Python
 </h1>
 <a href="2026-py/day01/2026_day01.py">
   <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
+</a>
+<h1 align="center">
+  2025 - 4 ⭐ - Python
+</h1>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/01.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/02.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/03.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/04.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/05.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/06.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/07.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/08.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/09.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/10.png" width="203px">
+</a>
+<a href="2025-py/day11/2025_day11.py">
+  <img src=".aoc_tiles/tiles/2025/11.png" width="203px">
+</a>
+<a href="2025-py/day12/2025_day12.py">
+  <img src=".aoc_tiles/tiles/2025/12.png" width="203px">
 </a>
 <h1 align="center">
   2024 - 50 ⭐ - 
