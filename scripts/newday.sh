@@ -38,12 +38,18 @@ YEAR = ${YEAR}
 DAY = ${DAY}
 
 
-def part1(part_data):
-    return 0
+def part1(client, part_data):
+    answer = 0
+    print("Part 1:", answer)
+    # res = client.submit_answer(YEAR, DAY, 1, answer)
+    # print(res.message)
 
 
-def part2(part_data):
-    return 0
+def part2(client, part_data):
+    answer = 0
+    print("Part 2:", answer)
+    # res = client.submit_answer(YEAR, DAY, 2, answer)
+    # print(res.message)
 
 
 if __name__ == "__main__":
@@ -53,17 +59,12 @@ if __name__ == "__main__":
         data = client.get_input(YEAR, DAY)
     except RuntimeError as error:
         sys.exit(f"❌ {YEAR} Tag {DAY}: {error}")
-    answer = part1(data)
-    print("Part 1:", answer)
-    res = client.submit_answer(YEAR, DAY, 1, answer)
-    print(res.message)
 
-    time.sleep(10)
+    part1(client, data)
 
-    answer = part2(data)
-    print("Part 2:", answer)
-    res = client.submit_answer(YEAR, DAY, 2, answer)
-    print(res.message)
+    # time.sleep(10)
+
+    # part2(client, data)
 
 EOF
 
