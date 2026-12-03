@@ -2,13 +2,16 @@
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 290/556 ⭐
+  Advent of Code - 294/556 ⭐
 </h1>
 <h1 align="center">
-  2026 - 2 ⭐ - Python
+  2026 - 4 ⭐ - Python/Uiua
 </h1>
-<a href="2026-py/day01/2026_day01.py">
+<a href="2026-uiua/day01/solution.ua">
   <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
+</a>
+<a href="2026-uiua/day02/solution.ua">
+  <img src=".aoc_tiles/tiles/2026/02.png" width="203px">
 </a>
 <h1 align="center">
   2025 - 4 ⭐ - Python
@@ -126,6 +129,12 @@
 </a>
 <a href="2024-py/day25/main.py">
   <img src=".aoc_tiles/tiles/2024/25.png" width="161px">
+</a>
+<h1 align="center">
+  2020 - 2 ⭐ - Uiua
+</h1>
+<a href="2020-uiua/day01/solution.ua">
+  <img src=".aoc_tiles/tiles/2020/01.png" width="161px">
 </a>
 <h1 align="center">
   2019 - 34 ⭐ - Python
