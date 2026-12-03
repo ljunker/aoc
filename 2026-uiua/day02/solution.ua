@@ -8,6 +8,3 @@ P₂ Idx "rybryb"
 I ← Idx &fras "input.txt"
 P₁ I
 P₂ I
-⊣Idx "obbvb"
-×6/+≤⊸(⊂0↘¯1) Idx "obbvb"
-+
