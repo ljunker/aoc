@@ -7,4 +7,4 @@ repos:
                 - --auto-add-tiles-to-git=amend
                 - --language-sorting=ua,py,go
                 - --count-as-solved-when=both
-                - --year-pattern=(?<!\d)(20[123]\d)-(?:py|go)(?=/)
+                - --year-pattern=(?<!\d)(20[123]\d)-(?:py|go|uiua)(?=/)
